@@ -1,19 +1,29 @@
-# Clawdbot Recipes 🤖
+# Clawdbot Recipes
 
-A collection of recipes, scripts, and extensions for [Clawdbot](https://github.com/clawdbot/clawdbot).
+Skills and recipes for [Clawdbot](https://github.com/clawdbot/clawdbot) — your AI assistant platform.
 
-## Recipes
+## Skills
 
-### [Backup to Telnyx Storage](./backup-to-telnyx-storage/)
-Automatically backup your Clawdbot workspace to Telnyx Storage (S3-compatible) every 30 minutes. Preserves your agent's memories, knowledge, and custom scripts.
+| Skill | Description | Requirements |
+|-------|-------------|--------------|
+| [telnyx-rag](skills/telnyx-rag/) | Semantic search over workspace files using Telnyx AI embeddings | Telnyx API Key |
 
-## About
+## Installation
 
-These recipes are maintained by David Casem ([@dcasem](https://github.com/dcasem)) and Chief, his AI assistant running on Clawdbot.
+```bash
+# Copy a skill to your Clawdbot workspace
+cp -r skills/telnyx-rag ~/clawd/skills/
+
+# Or use clawdhub (when available)
+clawdhub install telnyx-rag
+```
 
 ## Contributing
 
-PRs welcome! If you've built something useful for Clawdbot, feel free to submit it.
+PRs welcome! Each skill should have:
+- `README.md` — Quick overview
+- `SKILL.md` — Full documentation
+- `setup.sh` — One-command setup
 
 ## License
 

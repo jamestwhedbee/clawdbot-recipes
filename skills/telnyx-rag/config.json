@@ -1,0 +1,21 @@
+{
+  "bucket": "clawdbot-memory",
+  "region": "us-central-1",
+  "workspace": ".",
+  "patterns": [
+    "MEMORY.md",
+    "USER.md",
+    "SOUL.md",
+    "AGENTS.md",
+    "TOOLS.md",
+    "GUARDRAILS.md",
+    "memory/*.md",
+    "knowledge/*.json",
+    "knowledge/*.md",
+    "skills/*/SKILL.md",
+    "docs/*.md"
+  ],
+  "priority_prefixes": ["memory/", "MEMORY.md"],
+  "exclude": ["*.tmp", "*~", ".git/*", "__pycache__/*", "node_modules/*"],
+  "default_num_docs": 5
+}
