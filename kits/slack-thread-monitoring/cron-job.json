@@ -1,0 +1,15 @@
+{
+  "name": "slack-thread-monitor",
+  "description": "Monitor active Slack threads every 2 minutes",
+  "enabled": true,
+  "schedule": {
+    "kind": "every",
+    "everyMs": 120000
+  },
+  "sessionTarget": "main",
+  "wakeMode": "next-heartbeat",
+  "payload": {
+    "kind": "systemEvent",
+    "text": "🧵 SLACK THREAD CHECK: Read memory/config/active-slack-threads.json. For each active thread: fetch new replies via Slack API (conversations.replies), check if tagged or asked a question, respond if needed, update last_checked. Close threads with no activity for 24h."
+  }
+}
