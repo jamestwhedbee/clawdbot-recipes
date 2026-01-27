@@ -19,19 +19,7 @@ export TELNYX_API_KEY="KEY..."
 
 ## How It Works
 
-```
-┌─────────────────┐     ┌─────────────────────────────┐
-│  Your Workspace │     │     Telnyx Cloud            │
-│  ├── memory/    │────▶│  Storage: your-bucket/      │
-│  ├── knowledge/ │     │     └── (your files)        │
-│  └── skills/    │     │              │              │
-└─────────────────┘     │              ▼ auto-embed   │
-                        │     Telnyx AI Embeddings    │
-        Query ─────────▶│              │              │
-                        │              ▼              │
-        Results ◀───────│     Similarity Search       │
-                        └─────────────────────────────┘
-```
+![How It Works](diagram.svg)
 
 ## Features
 
