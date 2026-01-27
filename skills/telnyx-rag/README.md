@@ -17,6 +17,22 @@ export TELNYX_API_KEY="KEY..."
 ./search.py "What are my communication preferences?"
 ```
 
+## How It Works
+
+```
+┌─────────────────┐     ┌─────────────────────────────┐
+│  Your Workspace │     │     Telnyx Cloud            │
+│  ├── memory/    │────▶│  Storage: your-bucket/      │
+│  ├── knowledge/ │     │     └── (your files)        │
+│  └── skills/    │     │              │              │
+└─────────────────┘     │              ▼ auto-embed   │
+                        │     Telnyx AI Embeddings    │
+        Query ─────────▶│              │              │
+                        │              ▼              │
+        Results ◀───────│     Similarity Search       │
+                        └─────────────────────────────┘
+```
+
 ## Features
 
 - 🔍 **Semantic search** — find info by meaning, not just keywords
