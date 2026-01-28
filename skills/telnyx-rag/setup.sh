@@ -11,7 +11,14 @@
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-BUCKET="${1:-clawdbot-memory}"
+# Generate a unique default bucket name if not provided
+# S3/Telnyx bucket names must be globally unique!
+if [ -z "$1" ]; then
+    RANDOM_SUFFIX=$(head -c 4 /dev/urandom | xxd -p)
+    BUCKET="clawdbot-memory-${RANDOM_SUFFIX}"
+else
+    BUCKET="$1"
+fi
 
 echo ""
 echo "🧠 Telnyx RAG Memory Setup"

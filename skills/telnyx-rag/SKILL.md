@@ -47,9 +47,13 @@ echo 'TELNYX_API_KEY=KEY...' > .env
 ./setup.sh
 ```
 
-### Custom Bucket Name
+### Bucket Names
+
+**Important:** Bucket names must be globally unique across all Telnyx Storage users. The setup script auto-generates a unique name like `clawdbot-memory-a1b2c3d4` if you don't provide one.
+
+To use your own name:
 ```bash
-./setup.sh my-custom-bucket
+./setup.sh my-unique-bucket-name
 ```
 
 ## Usage
@@ -86,7 +90,7 @@ Edit `config.json` to customize what gets indexed:
 
 ```json
 {
-  "bucket": "clawdbot-memory",
+  "bucket": "your-unique-bucket-name",
   "region": "us-central-1",
   "workspace": ".",
   "patterns": [
